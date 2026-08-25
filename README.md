@@ -25,7 +25,7 @@ Senior Operations Leader and transitioning Cybersecurity Professional specialize
 
 ---
 
-####🚀 Certifications & Education
+#### 🚀 Certifications & Education
 
 * **B.S. Cybersecurity Technology** | University of Maryland Global Campus (In Progress)
 * **CompTIA Security+** | Active & Current
